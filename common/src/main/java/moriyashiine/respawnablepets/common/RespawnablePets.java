@@ -15,7 +15,7 @@ public class RespawnablePets implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
-		MidnightConfig.init(MOD_ID, RespawnablePetsConfig.class);
+		MidnightConfig.register(MOD_ID, RespawnablePetsConfig.class);
 		SLib.init(MOD_ID);
 		initRegistries();
 		initEvents();
